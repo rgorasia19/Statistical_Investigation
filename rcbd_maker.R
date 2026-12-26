@@ -1,7 +1,7 @@
 make_rcbd_sheet <- function(
     tape_types = c("duct", "clear", "masking"),
     lengths = c("short", "medium", "long"),
-    n_blocks = 2,
+    n_blocks = 3,
     prefix = "P",
     seed = 20261220
 ) {
@@ -38,5 +38,5 @@ make_rcbd_sheet <- function(
   out
 }
 
-pilot_df <- make_rcbd_sheet(n_blocks = 2, prefix = "P", seed = 101)
+pilot_df <- make_rcbd_sheet(n_blocks = 3, prefix = "P", seed = 101)
 write.csv(pilot_df, "pilot_randomisation.csv", row.names = FALSE)
