@@ -1,28 +1,28 @@
-"block", "run_order", "strip_id", "tape_type", "width_mm", "carrier_clamp_g", "max_mass_g", "hold_s", "failure_timing", "failure_mode", "residue", "trial_time_s", "notes"
-      1,           1, "P1-01"   , "masking"  , "24"      , 150              , 5050        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           2, "P1-02"   , "duct"     , "8"       , 150              , 2550        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           3, "P1-03"   , "masking"  , "16"      , 150              , 2380        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           4, "P1-04"   , "clear"    , "24"      , 150              , 4090        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           5, "P1-05"   , "clear"    , "8"       , 150              , 1420        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           6, "P1-06"   , "masking"  , "8"       , 150              , 2160        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           7, "P1-07"   , "duct"     , "24"      , 150              , 6550        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           8, "P1-08"   , "clear"    , "16"      , 150              , 1940        , NA      , NA              , NA            , NA       , NA            , ""
-      1,           9, "P1-09"   , "duct"     , "16"      , 150              , 4390        , NA      , NA              , NA            , NA       , NA            , ""
-      2,           1, "P2-01"   , "duct"     , "16"      , 9                , 3560        , NA      , NA              , "tear"        , NA       , NA            , "done 1 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter"
-      2,           2, "P2-02"   , "duct"     , "8"       , 9                , 1570        , NA      , NA              , "tear"        , NA       , NA            , "done 2 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter"
-      2,           3, "P2-03"   , "clear"    , "24"      , 9                , 4810        , NA      , NA              , "tear"        , NA       , NA            , "done 3 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter"
-      2,           4, "P2-04"   , "masking"  , "8"       , 9                , 1880        , NA      , NA              , "tear"        , NA       , NA            , "done 7 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)"
-      2,           5, "P2-05"   , "masking"  , "24"      , 9                , 4920        , NA      , NA              , "tear"        , NA       , NA            , "done 8 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)"
-      2,           6, "P2-06"   , "clear"    , "16"      , 9                , 1810        , NA      , NA              , "tear"        , NA       , NA            , "done 4 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter"
-      2,           7, "P2-07"   , "clear"    , "8"       , 9                , 1470        , NA      , NA              , "tear"        , NA       , NA            , "done 5 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter"
-      2,           8, "P2-08"   , "masking"  , "16"      , 9                , 2740        , NA      , NA              , "tear"        , NA       , NA            , "done 9 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)"
-      2,           9, "P2-09"   , "duct"     , "24"      , 9                , 7130        , NA      , NA              , "tear"        , NA       , NA            , "done 6 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter"
-      3,           1, "P3-01"   , "clear"    , "16"      , NA               , 2420        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           2, "P3-02"   , "masking"  , "8"       , NA               , 1900        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           3, "P3-03"   , "duct"     , "8"       , NA               , 3400        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           4, "P3-04"   , "masking"  , "16"      , NA               , 3010        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           5, "P3-05"   , "duct"     , "16"      , NA               , 4720        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           6, "P3-06"   , "duct"     , "24"      , NA               , 5990        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           7, "P3-07"   , "masking"  , "24"      , NA               , 5240        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           8, "P3-08"   , "clear"    , "24"      , NA               , 3410        , NA      , NA              , NA            , NA       , NA            , ""
-      3,           9, "P3-09"   , "clear"    , "8"       , NA               , 1520        , NA      , NA              , NA            , NA       , NA            , ""
+block,run_order,strip_id,tape_type,width_mm,carrier_clamp_g,max_mass_g,total_mass_g,hold_s,failure_timing,failure_mode,residue,trial_time_s,notes
+1,1,P1-01,masking,24,150,5050,5200,NA,NA,tear,NA,NA,
+1,2,P1-02,duct,8,150,2550,2700,NA,NA,tear,NA,NA,
+1,3,P1-03,masking,16,150,2380,2530,NA,NA,tear,NA,NA,
+1,4,P1-04,clear,24,150,4090,4240,NA,NA,tear,NA,NA,
+1,5,P1-05,clear,8,150,1420,1570,NA,NA,tear,NA,NA,
+1,6,P1-06,masking,8,150,2160,2310,NA,NA,tear,NA,NA,
+1,7,P1-07,duct,24,150,6550,6700,NA,NA,tear,NA,NA,
+1,8,P1-08,clear,16,150,1940,2090,NA,NA,tear,NA,NA,
+1,9,P1-09,duct,16,150,4390,4540,NA,NA,tear,NA,NA,
+2,1,P2-01,duct,16,9,3560,3569,NA,NA,tear,NA,NA,done 1 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter
+2,2,P2-02,duct,8,9,1570,1579,NA,NA,tear,NA,NA,done 2 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter
+2,3,P2-03,clear,24,9,4810,4819,NA,NA,tear,NA,NA,done 3 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter
+2,4,P2-04,masking,8,9,1880,1889,NA,NA,tear,NA,NA,done 7 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)
+2,5,P2-05,masking,24,9,4920,4929,NA,NA,tear,NA,NA,done 8 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)
+2,6,P2-06,clear,16,9,1810,1819,NA,NA,tear,NA,NA,done 4 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter
+2,7,P2-07,clear,8,9,1470,1479,NA,NA,tear,NA,NA,done 5 of 9 on 2027-01-01; clamp slips were repeated until the tape tore; none came off the counter
+2,8,P2-08,masking,16,9,2740,2749,NA,NA,tear,NA,NA,done 9 of 9; result reported 2027-01-02 after the other six; masking tape arrived late; planned as duct: duct and masking swapped across block 2 (duct used by mistake for first two strips)
+2,9,P2-09,duct,24,9,7130,7139,NA,NA,tear,NA,NA,done 6 of 9 on 2027-01-01; planned as masking: duct and masking swapped across block 2 (duct used by mistake for first two strips); clamp slips were repeated until the tape tore; none came off the counter
+3,1,P3-01,clear,16,NA,2420,2420,NA,NA,tear,NA,NA,
+3,2,P3-02,masking,8,NA,1900,1900,NA,NA,tear,NA,NA,
+3,3,P3-03,duct,8,NA,3400,3400,NA,NA,tear,NA,NA,
+3,4,P3-04,masking,16,NA,3010,3010,NA,NA,tear,NA,NA,
+3,5,P3-05,duct,16,NA,4720,4720,NA,NA,tear,NA,NA,
+3,6,P3-06,duct,24,NA,5990,5990,NA,NA,tear,NA,NA,
+3,7,P3-07,masking,24,NA,5240,5240,NA,NA,tear,NA,NA,
+3,8,P3-08,clear,24,NA,3410,3410,NA,NA,tear,NA,NA,
+3,9,P3-09,clear,8,NA,1520,1520,NA,NA,tear,NA,NA,
